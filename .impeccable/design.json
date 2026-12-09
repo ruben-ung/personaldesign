@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T21:00:00Z",
+  "title": "Design System: Personal Design",
+  "extensions": {
+    "colorMeta": {
+      "voronet-blue": {
+        "role": "primary",
+        "displayName": "Voroneț Blue",
+        "canonical": "#1d3f8f",
+        "tonalRamp": [
+          "#010727",
+          "#0e214f",
+          "#233e7b",
+          "#3a5daa",
+          "#5a80cf",
+          "#82a4e9",
+          "#acc9ff",
+          "#d7efff"
+        ]
+      },
+      "night-blue": {
+        "role": "primary",
+        "displayName": "Night Blue",
+        "canonical": "#142d66",
+        "tonalRamp": [
+          "#020921",
+          "#142345",
+          "#2b406e",
+          "#446099",
+          "#6481bd",
+          "#8ba5d9",
+          "#b3caf6",
+          "#ddefff"
+        ]
+      },
+      "ink-blue": {
+        "role": "primary",
+        "displayName": "Ink Blue",
+        "canonical": "#0e1f47",
+        "tonalRamp": [
+          "#040a1b",
+          "#19243d",
+          "#314163",
+          "#4c618b",
+          "#6c82af",
+          "#92a5cc",
+          "#b9caeb",
+          "#e2efff"
+        ]
+      },
+      "limewash": {
+        "role": "neutral",
+        "displayName": "Limewash",
+        "canonical": "#f3ead6",
+        "tonalRamp": [
+          "#0e0b05",
+          "#29251b",
+          "#474135",
+          "#686151",
+          "#898271",
+          "#aba496",
+          "#cec9bc",
+          "#f2eee4"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Ochre",
+        "canonical": "#b8862f",
+        "tonalRamp": [
+          "#180600",
+          "#391e00",
+          "#5d3a00",
+          "#835700",
+          "#a6792a",
+          "#c59e60",
+          "#e5c492",
+          "#ffeac4"
+        ]
+      },
+      "ochre-shadow": {
+        "role": "secondary",
+        "displayName": "Ochre Shadow",
+        "canonical": "#8a6220",
+        "tonalRamp": [
+          "#160700",
+          "#362000",
+          "#583c08",
+          "#7e591e",
+          "#a17b41",
+          "#c09f70",
+          "#e0c49d",
+          "#ffebcc"
+        ]
+      },
+      "oxblood": {
+        "role": "secondary",
+        "displayName": "Oxblood",
+        "canonical": "#8e2a1e",
+        "tonalRamp": [
+          "#200000",
+          "#460e07",
+          "#70261c",
+          "#9c3f32",
+          "#c36253",
+          "#e08b7c",
+          "#fdb4a7",
+          "#ffdfd4"
+        ]
+      },
+      "signal-red": {
+        "role": "tertiary",
+        "displayName": "Signal Red",
+        "canonical": "#c00000",
+        "tonalRamp": [
+          "#290000",
+          "#540000",
+          "#830000",
+          "#b5130c",
+          "#de4436",
+          "#fa7867",
+          "#ffa796",
+          "#ffd5c7"
+        ]
+      },
+      "lamp-black": {
+        "role": "neutral",
+        "displayName": "Lamp Black",
+        "canonical": "#1a1714",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#272523",
+          "#44413f",
+          "#64605d",
+          "#85827e",
+          "#a8a4a1",
+          "#cbc8c6",
+          "#f0eeec"
+        ]
+      },
+      "umber-ink": {
+        "role": "neutral",
+        "displayName": "Umber Ink",
+        "canonical": "#4a4238",
+        "tonalRamp": [
+          "#0e0b07",
+          "#29241e",
+          "#474139",
+          "#686056",
+          "#898177",
+          "#aba49b",
+          "#cec8c0",
+          "#f3eee8"
+        ]
+      },
+      "sky-wash": {
+        "role": "neutral",
+        "displayName": "Sky Wash",
+        "canonical": "#d9e2f5",
+        "tonalRamp": [
+          "#080b11",
+          "#21252e",
+          "#3c424e",
+          "#5a6170",
+          "#7b8292",
+          "#9ea5b3",
+          "#c4c9d5",
+          "#eaeff8"
+        ]
+      },
+      "candle-amber": {
+        "role": "neutral",
+        "displayName": "Candle Amber",
+        "canonical": "#ffd27a",
+        "tonalRamp": [
+          "#160700",
+          "#362000",
+          "#593c00",
+          "#7f5a00",
+          "#a27b27",
+          "#c1a05f",
+          "#e1c591",
+          "#ffecc3"
+        ]
+      },
+      "field-paper": {
+        "role": "neutral",
+        "displayName": "Field Paper",
+        "canonical": "#fffaf0",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272520",
+          "#45423b",
+          "#656159",
+          "#86827a",
+          "#a8a59d",
+          "#ccc9c3",
+          "#f1eee9"
+        ]
+      },
+      "field-edge": {
+        "role": "neutral",
+        "displayName": "Field Edge",
+        "canonical": "#a8977a",
+        "tonalRamp": [
+          "#100a02",
+          "#2c2415",
+          "#4c402c",
+          "#6e5f46",
+          "#8f8066",
+          "#b1a38c",
+          "#d3c8b5",
+          "#f6edde"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 only, limewash on blue."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service and step h3s, inscription-band titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero lead and section intros, max 40ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, buttons, inputs at 19px."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Card descriptions, nav links, field labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Panel provenance strips and footnotes; 16px on mobile is the floor."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "All button labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-rest",
+        "value": "0 1px 0 #8a6220, 0 14px 26px -16px rgba(5,12,35,.8)",
+        "purpose": "Every framed panel at rest."
+      },
+      {
+        "name": "panel-lift",
+        "value": "0 1px 0 #8a6220, 0 24px 34px -18px rgba(5,12,35,.9)",
+        "purpose": "Panel hover, with translateY(-5px)."
+      },
+      {
+        "name": "frieze-highlight",
+        "value": "inset 0 3px 0 rgba(255,255,255,.18)",
+        "purpose": "Top edge of the ochre frieze."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #ffd27a; outline-offset: 3px",
+        "purpose": "Keyboard focus on the blue wall."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-hover",
+        "value": "cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Button lift (160ms), panel lift (280ms), photo scale (500ms)."
+      },
+      {
+        "name": "ease-paint",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Hero rise (800ms) and register paint-in (700-900ms, 70-100ms stagger); skipped under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "desktop-narrow",
+        "value": "1180px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The quote action; the only decorative use of signal red.",
+      "html": "<div class=\"ds-wall\"><a class=\"ds-btn ds-btn-primary\" href=\"#\">Cere o ofertă</a></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-wall{background:var(--blue);padding:24px}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:3px;font:700 19px/1 var(--text);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}.ds-btn svg{width:20px;height:20px;flex:none}.ds-btn-primary{background:var(--red);color:#fff;border-color:#e7b9a6;box-shadow:0 8px 18px -8px rgba(0,0,0,.5)}.ds-btn-primary:hover{background:#d10a0a;transform:translateY(-2px)}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "The call action on the blue wall, with an inline phone glyph.",
+      "html": "<div class=\"ds-wall\"><a class=\"ds-btn ds-btn-line\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/></svg>Sună 0742 534 383</a></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-wall{background:var(--blue);padding:24px}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:3px;font:700 19px/1 var(--text);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}.ds-btn svg{width:20px;height:20px;flex:none}.ds-btn-line{color:var(--lime);border-color:var(--lime)}.ds-btn-line:hover{background:var(--lime);color:var(--blue-ink);transform:translateY(-2px)}"
+    },
+    {
+      "name": "Framed Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A work photograph in the ochre frame with an oxblood inner line and a provenance label that turns red on hover.",
+      "html": "<div class=\"ds-wall\"><figure class=\"ds-panel\"><div class=\"ds-panel__img\"></div><figcaption class=\"ds-panel__label\"><b>Nobilia</b> · Iași</figcaption></figure></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-wall{background:var(--blue);padding:24px}.ds-panel{margin:0;width:260px;background:var(--ochre);padding:7px;box-shadow:0 1px 0 var(--ochre-dark),0 14px 26px -16px rgba(5,12,35,.8);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s}.ds-panel__img{aspect-ratio:1/1;background:var(--blue-ink);outline:1.5px solid var(--oxblood);outline-offset:-1.5px}.ds-panel__label{background:var(--lime);color:var(--ink);margin-top:7px;padding:9px 14px 10px;font:400 17px/1.35 var(--text);transition:background-color .2s,color .2s}.ds-panel:hover{transform:translateY(-5px);box-shadow:0 1px 0 var(--ochre-dark),0 24px 34px -18px rgba(5,12,35,.9)}.ds-panel:hover .ds-panel__label{background:var(--red);color:#fff}"
+    },
+    {
+      "name": "Inscription Band",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "Names a register of work: a limewash plaque lettered into an ochre frieze band.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-band\"><h3 class=\"ds-band__title\">Inscripționări auto</h3><p class=\"ds-band__text\">Mașini, dube, camioane și autobuze.</p></div></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-wall{background:var(--blue);padding:24px}.ds-band{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 28px;background:var(--ochre);border-block:2px solid var(--oxblood);padding:6px}.ds-band__title{margin:0;background:var(--lime);color:var(--oxblood);font:400 26px/1.3 var(--display);letter-spacing:-.01em;padding:8px 20px 10px;outline:1.5px solid var(--oxblood);outline-offset:-1.5px}.ds-band__text{margin:0;color:var(--blue-ink);font:500 18px/1.4 var(--text);padding-right:14px}"
+    },
+    {
+      "name": "Frieze",
+      "kind": "custom",
+      "refersTo": "frieze",
+      "description": "The full-width ochre band that parts the wall into registers.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-frieze\"></div></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-wall{background:var(--blue);padding:24px}.ds-frieze{height:14px;background:var(--ochre);border-block:2px solid var(--oxblood);box-shadow:inset 0 3px 0 rgba(255,255,255,.18)}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A quote-form field on the limewash form surface.",
+      "html": "<div class=\"ds-form\"><label class=\"ds-field\"><span>Telefon</span><input type=\"tel\" required></label></div>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-form{background:var(--lime);color:var(--ink);padding:28px;outline:1.5px solid var(--oxblood);outline-offset:-1.5px}.ds-field{display:grid;gap:8px}.ds-field span{font:700 18px/1.3 var(--text)}.ds-field input{font:400 19px/1.4 var(--text);color:var(--ink);background:#fffaf0;border:2px solid #a8977a;border-radius:3px;padding:13px 14px;min-height:56px;caret-color:var(--red)}.ds-field input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,63,143,.25)}.ds-field input:user-invalid{border-color:var(--red)}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Sticky night-blue header with an ochre rule and nav links.",
+      "html": "<header class=\"ds-top\"><strong class=\"ds-logo\">Personal Design</strong><nav class=\"ds-nav\"><a href=\"#\">Servicii</a><a href=\"#\">Cum lucrăm</a><a href=\"#\">Clienți</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ":host{--blue:#1d3f8f;--blue-deep:#142d66;--blue-ink:#0e1f47;--lime:#f3ead6;--ochre:#b8862f;--ochre-dark:#8a6220;--oxblood:#8e2a1e;--red:#c00000;--ink:#1a1714;--ink-soft:#4a4238;--cream-soft:#d9e2f5;--display:'Young Serif',Georgia,serif;--text:'Atkinson Hyperlegible Next','Segoe UI',sans-serif}.ds-top{display:flex;align-items:center;gap:28px;min-height:80px;padding:0 24px;background:var(--blue-deep);border-bottom:3px solid var(--ochre);color:var(--lime)}.ds-logo{font:400 24px/1 var(--display)}.ds-nav{display:flex;gap:6px;margin-left:auto}.ds-nav a{color:inherit;padding:10px 12px;font:500 18px/1.2 var(--text);text-decoration:none;border-bottom:2px solid transparent}.ds-nav a:hover{border-color:var(--ochre)}.ds-nav a:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Painted Facade",
+    "overview": "The site is an exterior wall painted in horizontal registers, after the Bucovina monastery facades that told stories to passers-by. Deep Voroneț blue is the wall and owns at least a third of every screen. Every piece of proof sits in a framed panel: an ochre frame, a thin oxblood inner line, and a limewash label strip naming the client and the town. Registers are parted by ochre friezes, and each row of work is named on an inscription band lettered into the frieze.\n\nThe wall is dense, not airy. Real job photographs are the content and the ornament at once; there are no decorative illustrations, saints, crosses or invented motifs. The ground is flat blue by intent: the wall is not textured with a generated noise or limewash overlay. Depth comes only from the panels sitting slightly proud of the wall.\n\nLegibility is a hard constraint, not a preference. The owner reads poorly below 16px, so every visible text is at least 16px, body is 19px, contrast is strong and tap targets are large (48px minimum, 56px for primary controls).",
+    "keyCharacteristics": [
+      "Voroneț blue ground on at least a third of every screen; limewash panels carry the reading.",
+      "Ochre frame (7px) with an oxblood inner line around every photograph and text panel.",
+      "Named provenance on every work panel: client in bold, then town or object.",
+      "Carved, solid serif headlines over a highly legible sans body.",
+      "One red, kept for the action.",
+      "No visible text below 16px, anywhere, at any breakpoint."
+    ],
+    "rules": [
+      {
+        "name": "The One Wall Rule",
+        "body": "Voroneț blue (or its deeper courses) covers at least a third of every screen. A limewash band may interrupt the wall, but it never replaces it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Is The Action Rule",
+        "body": "Signal red appears only on the primary action (\"Cere o ofertă\", \"Trimite cererea\") and on a panel label strip while that panel is hovered. Its one functional exception is an invalid form field's border. Never use red for decoration, headings, focus rings or secondary links.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sixteen Floor Rule",
+        "body": "No visible text is ever set below 16px, at any breakpoint, including captions, footnotes, legal text and mobile labels. Body is 19px. This is an accessibility commitment to the owner, not a style choice; if something does not fit at 16px, cut words, never shrink type.",
+        "section": "typography"
+      },
+      {
+        "name": "The Carved Weight Rule",
+        "body": "Display and headline text is Young Serif at weight 400 with -0.01em tracking and balanced wrapping. Never bold it, never set it in the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Wall Rule",
+        "body": "The blue ground is a flat colour. Do not add noise, grain, plaster or limewash textures to it; the real photographs supply all the material.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Voroneț blue on at least a third of every screen.",
+      "Do frame every photograph and every reading surface in the ochre field plus oxblood inner line (7px, 1.5px).",
+      "Do caption every work panel with the real client and town or object, client in bold.",
+      "Do set every visible text at 16px or larger, with body at 19px; cut copy before shrinking type.",
+      "Do keep tap targets at least 48px, and primary controls at 56px.",
+      "Do use the candle-amber 3px focus ring on blue surfaces.",
+      "Do separate major sections with the ochre frieze and name each work row on an inscription band."
+    ],
+    "donts": [
+      "Don't use signal red for anything but the primary action, the hovered panel label, and an invalid field border.",
+      "Don't set any visible text below 16px, including legal text, captions and mobile labels.",
+      "Don't add texture, noise or a fake limewash overlay to the blue wall.",
+      "Don't add saints, crosses, folk ornaments or decorative illustrations; real job photographs are the only imagery.",
+      "Don't round frames or panels; only controls take the 3px corner.",
+      "Don't bold Young Serif headlines or set headlines in the sans."
+    ]
+  }
+}

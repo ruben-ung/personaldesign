@@ -10,7 +10,6 @@ colors:
   ochre-shadow: "#8a6220"
   oxblood: "#8e2a1e"
   signal-red: "#c00000"
-  signal-red-deep: "#9c0000"
   lamp-black: "#1a1714"
   umber-ink: "#4a4238"
   sky-wash: "#d9e2f5"
@@ -156,7 +155,6 @@ A fresco palette: one deep blue wall, warm earth frames, limewash for reading, a
 
 ### Tertiary
 - **Signal Red** (signal-red): the logo's red. The primary action button and the hover state of panel label strips. Nothing else decorative.
-- **Signal Red Deep** (signal-red-deep): the underside of the primary button.
 
 ### Neutral
 - **Limewash** (limewash): text on blue, and the reading surface of panels, labels, the process wall, the form and the GDPR document.

@@ -38,6 +38,12 @@
         ],
         "createdAt": "2026-12-09T18:40:50.689Z",
         "reason": "Claude: the 7px ochre .doc is the panel frame; text sits in the inner limewash div with 24-56px padding"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "hyperlegible next\",\"segoe ui\",sans-serif",
+        "createdAt": "2026-12-09T18:51:38.035Z",
+        "reason": "Claude: same stack DESIGN.md declares (Atkinson Hyperlegible Next, Segoe UI, sans-serif); detector compares the quoted CSS string"
       }
     ]
   }
