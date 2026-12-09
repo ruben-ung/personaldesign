@@ -1,4 +1,6 @@
 .src/
 shots/
 .taste-skill/
-.impeccable/
+.impeccable/hook.cache.json
+.impeccable/direction.json
+.impeccable/brief.md

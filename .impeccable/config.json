@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T18:18:12.621Z",
+        "reason": "Claude: .ly-live pulse in kit layout.css is unused on this page and disabled for site-kind other (layout.css:117)"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T18:18:13.453Z",
+        "reason": "Claude: radial-gradient at layout.css:255 is the product-hero stage, not used on this light service page"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T18:38:30.247Z",
+        "reason": "Claude: process and clients are full-bleed bands; their columns carry 44-64px internal padding and .wrap insets (verified in 1440/390 screenshots)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "gdpr.html"
+        ],
+        "createdAt": "2026-12-09T18:40:50.689Z",
+        "reason": "Claude: the 7px ochre .doc is the panel frame; text sits in the inner limewash div with 24-56px padding"
+      }
+    ]
+  }
+}
